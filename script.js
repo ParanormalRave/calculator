@@ -7,7 +7,6 @@ const del = document.querySelector('#del');
 const equal = document.querySelector('#equal')
 
 toggle.addEventListener("click", () => {
-    toggle.textContent === 
     body.classList.toggle("dark-mode");
 });
 
